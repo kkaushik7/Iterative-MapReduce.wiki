@@ -43,3 +43,19 @@ For each element A<sub>ij</sub> of A, return a key, value pair (i, k), (A, j, A<
 For each element B<sub>jk</sub> of B, return a key, value pair (i, k), (B, j, B<sub>jk</sub>) for i = 1, 2, . . . number of rows of A.  
 **Reducer :**  
 For each key (i, k), emit the key-value pair (i, k), P<sub>ik</sub> where, P<sub>ik</sub> = ∑<sub>j</sub> A<sub>ij</sub> * B<sub>jk</sub>  
+
+# 3. To Compute the Steady State Matrix
+
+This is the algorithm to iterate between the MapReduce operations and compute the Steady State Matrix. This uses the two step multiplication framework.
+
+
+***
+
+**ALGORITHM 2**   Steady State Computation using Two Step Matrix Multiplication    
+**INPUT** A Stochastic matrix **P** (*n* x *n*). The input format is as shown in `Figure 1`. A and B correspond to the same matrix  
+**OUTPUT** The Product of A and B  
+
+***
+1.	Set  A = P, B = P, i = 1
+2.	i = i+1. Compute A x B using Algorithm 1. If AB = P, stop and return AB and i. Otherwise, go to step 3
+3.	Set A = AB and B = P. Return to step 2.
