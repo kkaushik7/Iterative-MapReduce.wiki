@@ -52,7 +52,7 @@ This is the algorithm to iterate between the MapReduce operations and compute th
 ***
 
 **ALGORITHM 2**   Steady State Computation using Two Step Matrix Multiplication    
-**INPUT** A Stochastic matrix **P** (*n* x *n*). The input format is as shown in `Figure 1`. A and B correspond to the same matrix  
+**INPUT** A Stochastic matrix **P** (*n* x *n*). The input format is as shown below. A and B correspond to the same matrix  
 **OUTPUT** The Product of A and B  
 
 ***
@@ -60,4 +60,13 @@ This is the algorithm to iterate between the MapReduce operations and compute th
 2.	i = i+1. Compute A x B using Algorithm 1. If AB = P, stop and return AB and i. Otherwise, go to step 3
 3.	Set A = AB and B = P. Return to step 2.
 
-![C:/Users/user/Downloads/wiki1.PNG](C:/Users/user/Downloads/wiki1.PNG)
+# Sample Input Format for the steady state computing code if the transition matrix is an I<sub>2</sub> matrix
+
+A 1 1 1  
+A 1 2 0  
+A 2 1 0  
+A 2 2 1  
+B 1 1 1  
+B 1 2 0  
+B 2 1 0  
+B 2 2 1  
