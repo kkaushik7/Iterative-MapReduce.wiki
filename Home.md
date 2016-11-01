@@ -60,4 +60,4 @@ This is the algorithm to iterate between the MapReduce operations and compute th
 2.	i = i+1. Compute A x B using Algorithm 1. If AB = P, stop and return AB and i. Otherwise, go to step 3
 3.	Set A = AB and B = P. Return to step 2.
 
-![fig1](C:/Users/user/Downloads/wiki1.PNG)
+![C:/Users/user/Downloads/wiki1.PNG](C:/Users/user/Downloads/wiki1.PNG)
