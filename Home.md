@@ -60,7 +60,7 @@ This is the algorithm to iterate between the MapReduce operations and compute th
 2.	i = i+1. Compute A x B using Algorithm 1. If AB = P, stop and return AB and i. Otherwise, go to step 3
 3.	Set A = AB and B = P. Return to step 2.
 
-# Sample Input Format for the steady state computing code if the transition matrix is an I<sub>2</sub> matrix
+**Sample Input Format for the steady state computing code if the transition matrix is an I<sub>2</sub> matrix**
 
 A 1 1 1  
 A 1 2 0  
